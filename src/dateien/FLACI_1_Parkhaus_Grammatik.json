@@ -1,0 +1,111 @@
+{
+  "name": "Parkhaus Grammatik",
+  "description": "Ticket: P, mindestens eine Ziffer, E oder A",
+  "language": "",
+  "grammar": {
+    "bnf": [
+      {
+        "name": "S",
+        "rhs": [
+          [
+            [
+              {
+                "name": "P",
+                "type": "t"
+              },
+              {
+                "name": "Z",
+                "type": "nt"
+              }
+            ],
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "Z",
+        "rhs": [
+          [
+            [
+              {
+                "name": "0",
+                "type": "t"
+              },
+              {
+                "name": "R",
+                "type": "nt"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "1",
+                "type": "t"
+              },
+              {
+                "name": "R",
+                "type": "nt"
+              }
+            ],
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "R",
+        "rhs": [
+          [
+            [
+              {
+                "name": "0",
+                "type": "t"
+              },
+              {
+                "name": "R",
+                "type": "nt"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "1",
+                "type": "t"
+              },
+              {
+                "name": "R",
+                "type": "nt"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "E",
+                "type": "t"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "A",
+                "type": "t"
+              }
+            ],
+            ""
+          ]
+        ]
+      }
+    ],
+    "terminals": null,
+    "inputText": "S -> P Z\nZ -> 0 R | 1 R\nR -> 0 R | 1 R | E | A",
+    "testInput": "P11A"
+  },
+  "text": "S -> P Z\nZ -> 0 R | 1 R\nR -> 0 R | 1 R | E | A"
+}

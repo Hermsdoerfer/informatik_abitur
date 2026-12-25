@@ -1,0 +1,194 @@
+{
+  "name": "Parkhaus drei Ziffern",
+  "description": "P, eine bis drei Ziffern, E oder A",
+  "type": "DEA",
+  "automaton": {
+    "acceptCache": [],
+    "simulationInput": [],
+    "Alphabet": [
+      "P",
+      "0",
+      "1",
+      "E",
+      "A"
+    ],
+    "StackAlphabet": [
+      "|"
+    ],
+    "States": [
+      {
+        "ID": 1,
+        "Name": "q0",
+        "x": 80,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 1,
+            "Target": 2,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "P"
+            ]
+          }
+        ],
+        "Start": true
+      },
+      {
+        "ID": 2,
+        "Name": "q1",
+        "x": 220,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 2,
+            "Target": 3,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 3,
+        "Name": "q2",
+        "x": 360,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 3,
+            "Target": 4,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "Source": 3,
+            "Target": 6,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "E",
+              "A"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 4,
+        "Name": "q3",
+        "x": 500,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 4,
+            "Target": 5,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "Source": 4,
+            "Target": 6,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "E",
+              "A"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 5,
+        "Name": "q4",
+        "x": 640,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 5,
+            "Target": 6,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "E",
+              "A"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 6,
+        "Name": "q5",
+        "x": 500,
+        "y": 380,
+        "Final": true,
+        "Radius": 30,
+        "Transitions": [],
+        "Start": false
+      }
+    ],
+    "lastInputs": [
+      [
+        "P",
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "1",
+        "1",
+        "A"
+      ],
+      [
+        "P",
+        "0",
+        "1",
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "E"
+      ],
+      [
+        "P",
+        "0"
+      ],
+      [
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "0",
+        "E",
+        "A"
+      ]
+    ],
+    "allowPartial": true
+  }
+}

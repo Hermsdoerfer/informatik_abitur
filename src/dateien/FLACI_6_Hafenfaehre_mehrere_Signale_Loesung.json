@@ -1,0 +1,157 @@
+{
+  "name": "Hafenfähre mehrere Signale",
+  "description": "ein oder mehrere Signale hintereinander",
+  "type": "DEA",
+  "automaton": {
+    "acceptCache": [],
+    "simulationInput": [],
+    "Alphabet": [
+      "k",
+      "l"
+    ],
+    "StackAlphabet": [
+      "|"
+    ],
+    "States": [
+      {
+        "ID": 1,
+        "Name": "q0",
+        "x": 110,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 1,
+            "Target": 2,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "l"
+            ]
+          }
+        ],
+        "Start": true
+      },
+      {
+        "ID": 2,
+        "Name": "q1",
+        "x": 270,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 2,
+            "Target": 3,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "k"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 3,
+        "Name": "q2",
+        "x": 430,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 3,
+            "Target": 3,
+            "x": 0,
+            "y": -90,
+            "Labels": [
+              "k"
+            ]
+          },
+          {
+            "Source": 3,
+            "Target": 4,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "l"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 4,
+        "Name": "q3",
+        "x": 590,
+        "y": 200,
+        "Final": true,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 4,
+            "Target": 2,
+            "x": 0,
+            "y": 80,
+            "Labels": [
+              "l"
+            ]
+          }
+        ],
+        "Start": false
+      }
+    ],
+    "lastInputs": [
+      [
+        "l",
+        "k",
+        "l"
+      ],
+      [
+        "l",
+        "k",
+        "k",
+        "k",
+        "l"
+      ],
+      [
+        "l",
+        "l"
+      ],
+      [
+        "l",
+        "k"
+      ],
+      [
+        "k",
+        "k",
+        "l"
+      ],
+      [
+        "l",
+        "k",
+        "l",
+        "k"
+      ],
+      [
+        "l",
+        "k",
+        "l",
+        "l",
+        "k",
+        "k",
+        "l"
+      ],
+      [
+        "l",
+        "k",
+        "l",
+        "k",
+        "l"
+      ]
+    ],
+    "allowPartial": true
+  }
+}

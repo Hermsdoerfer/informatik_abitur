@@ -1,0 +1,58 @@
+{
+  "name": "Hafenfähre Grammatik",
+  "description": "Signal: l, mindestens ein k, l (enthält einen Fehler)",
+  "language": "",
+  "grammar": {
+    "bnf": [
+      {
+        "name": "S",
+        "rhs": [
+          [
+            [
+              {
+                "name": "l",
+                "type": "t"
+              },
+              {
+                "name": "A",
+                "type": "nt"
+              }
+            ],
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "A",
+        "rhs": [
+          [
+            [
+              {
+                "name": "k",
+                "type": "t"
+              },
+              {
+                "name": "A",
+                "type": "nt"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "l",
+                "type": "t"
+              }
+            ],
+            ""
+          ]
+        ]
+      }
+    ],
+    "terminals": null,
+    "inputText": "S -> l A\nA -> k A | l",
+    "testInput": "lkkkl"
+  },
+  "text": "S -> l A\nA -> k A | l"
+}

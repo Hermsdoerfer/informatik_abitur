@@ -1,0 +1,160 @@
+{
+  "name": "Parkhaus Fehlersuche",
+  "description": "Ticket: P, mindestens eine Ziffer, E oder A. Der Automat enthält zwei Fehler.",
+  "type": "DEA",
+  "automaton": {
+    "acceptCache": [],
+    "simulationInput": [],
+    "Alphabet": [
+      "P",
+      "0",
+      "1",
+      "E",
+      "A"
+    ],
+    "StackAlphabet": [
+      "|"
+    ],
+    "States": [
+      {
+        "ID": 1,
+        "Name": "q0",
+        "x": 110,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 1,
+            "Target": 2,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "P"
+            ]
+          }
+        ],
+        "Start": true
+      },
+      {
+        "ID": 2,
+        "Name": "q1",
+        "x": 270,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 2,
+            "Target": 3,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "0"
+            ]
+          },
+          {
+            "Source": 2,
+            "Target": 4,
+            "x": 0,
+            "y": -130,
+            "Labels": [
+              "1"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 3,
+        "Name": "q2",
+        "x": 430,
+        "y": 200,
+        "Final": false,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 3,
+            "Target": 3,
+            "x": 0,
+            "y": -90,
+            "Labels": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "Source": 3,
+            "Target": 4,
+            "x": 0,
+            "y": 0,
+            "Labels": [
+              "E",
+              "A"
+            ]
+          }
+        ],
+        "Start": false
+      },
+      {
+        "ID": 4,
+        "Name": "q3",
+        "x": 590,
+        "y": 200,
+        "Final": true,
+        "Radius": 30,
+        "Transitions": [
+          {
+            "Source": 4,
+            "Target": 4,
+            "x": 0,
+            "y": -90,
+            "Labels": [
+              "A"
+            ]
+          }
+        ],
+        "Start": false
+      }
+    ],
+    "lastInputs": [
+      [
+        "P",
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "1",
+        "1",
+        "A"
+      ],
+      [
+        "P",
+        "0",
+        "1",
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "E"
+      ],
+      [
+        "P",
+        "0"
+      ],
+      [
+        "0",
+        "E"
+      ],
+      [
+        "P",
+        "0",
+        "E",
+        "A"
+      ]
+    ],
+    "allowPartial": true
+  }
+}

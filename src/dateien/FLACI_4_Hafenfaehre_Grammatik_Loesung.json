@@ -1,0 +1,76 @@
+{
+  "name": "Hafenfähre Grammatik Lösung",
+  "description": "Signal: l, mindestens ein k, l",
+  "language": "",
+  "grammar": {
+    "bnf": [
+      {
+        "name": "S",
+        "rhs": [
+          [
+            [
+              {
+                "name": "l",
+                "type": "t"
+              },
+              {
+                "name": "A",
+                "type": "nt"
+              }
+            ],
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "A",
+        "rhs": [
+          [
+            [
+              {
+                "name": "k",
+                "type": "t"
+              },
+              {
+                "name": "B",
+                "type": "nt"
+              }
+            ],
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "B",
+        "rhs": [
+          [
+            [
+              {
+                "name": "k",
+                "type": "t"
+              },
+              {
+                "name": "B",
+                "type": "nt"
+              }
+            ],
+            ""
+          ],
+          [
+            [
+              {
+                "name": "l",
+                "type": "t"
+              }
+            ],
+            ""
+          ]
+        ]
+      }
+    ],
+    "terminals": null,
+    "inputText": "S -> l A\nA -> k B\nB -> k B | l",
+    "testInput": "lkkkl"
+  },
+  "text": "S -> l A\nA -> k B\nB -> k B | l"
+}
