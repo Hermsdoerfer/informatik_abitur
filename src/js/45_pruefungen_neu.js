@@ -29,7 +29,7 @@ k1.zurueckgeben(2)
 print(k1.stunden)
 `;
 SIMS.push(
-{id:'p5',t:'Kajakverleih am See',th:['al','rn'],tool:{t:'py'},ka:['al3','al3','al3','al3','al4'],kg:['rn1','rn2','rn2','rn4','rn3'],
+{id:'p5',archiv:true,t:'Kajakverleih am See',th:['al','rn'],tool:{t:'py'},ka:['al3','al3','al3','al3','al4'],kg:['rn1','rn2','rn2','rn4','rn3'],
 kon:'Ein Verleih an einem See verwaltet seine Kajaks mit einem Python-Programm. Zu jedem Kajak gehören die Nummer, die Anzahl der Plätze, die Angabe, ob es gerade verliehen ist, und die Betriebsstunden seit dem Kauf.',
 mat:[['M1 Klasse Kajak mit Hauptprogramm',`<pre>${KAJAK_START}</pre>`],['M2 Zweites Hauptprogramm',`<pre>a = Kajak(4, 1)
 b = Kajak(7, 2)
@@ -58,7 +58,7 @@ ges:[['Am Steg gibt es Strom, aber kein Netzwerkkabel. Das Haus mit dem Internet
 ['Eine Kundin öffnet am Smartphone die Seite des Verleihs. Beschreibe die Aufgabe des DNS-Servers dabei.',['Name der Seite wird in eine IP-Adresse übersetzt','Anfrage an den DNS-Server erfolgt vor dem Laden der Seite','danach wird die Seite vom Webserver mit dieser Adresse geladen']],
 ['Beim Senden einer Buchung geht ein Paket verloren. Erkläre, warum die Buchung trotzdem vollständig ankommt.',['TCP nummeriert die Teile','fehlendes Paket wird erneut gesendet','IP leitet nur weiter und garantiert die Ankunft nicht']],
 ['Alle Aushilfen melden sich mit demselben Passwort am Buchungssystem an. Die Chefin überlegt, eine Zwei-Faktor-Authentifizierung einzuführen. Nimm Stellung.',['gemeinsames Passwort: niemand weiß, wer was geändert hat','zweiter Faktor schützt, wenn das Passwort bekannt wird','braucht eigene Zugänge, ein gemeinsames Handy als Faktor ist unpraktisch','Urteil mit Vorschlag']]]},
-{id:'p6',t:'Schrittfolgen in der Tanz-App',th:['sa','dm'],tool:{t:'dea',alph:['v','s','d']},ka:['sa1','sa2','sa2','sa2','sa3'],kg:['dm1','dm2','dm3','dm4','dm4'],
+{id:'p6',archiv:true,t:'Schrittfolgen in der Tanz-App',th:['sa','dm'],tool:{t:'dea',alph:['v','s','d']},ka:['sa1','sa2','sa2','sa2','sa3'],kg:['dm1','dm2','dm3','dm4','dm4'],
 kon:'Eine App zeigt Schrittfolgen zum Nachtanzen. v steht für einen Schritt vorwärts, s für einen Seitschritt und d für eine Drehung. Eine gültige Folge beginnt mit v. Danach kommen beliebig viele Schritte v und s. Am Ende steht genau eine Drehung.',
 mat:[['M1 Grammatik','<p>N = {S, A}, T = {v, s, d}, Startsymbol S</p><pre>S → vA\nA → vA | sA | d</pre>'],['M2 Beispiele','<table><tr><th>gültig</th><td>vd, vsd, vssd, vvsvd</td></tr><tr><th>ungültig</th><td>d, sd, vs, vdd, vdsd</td></tr></table>']],
 auf:[['Gib mit der Grammatik aus M1 eine vollständige Ableitung der Schrittfolge vssd an.','I',['Beginn mit dem Startsymbol S','S ⇒ vA ⇒ vsA ⇒ vssA ⇒ vssd','in jedem Schritt wird genau ein Nichtterminal ersetzt','Ende erreicht, weil nur noch Terminale vorhanden sind']],
@@ -76,7 +76,7 @@ ges:[['Die App speichert Tänze und die Personen, die sie geübt haben. Entwickl
 ['Die Leitung möchte wissen, wie oft jeder Tanz geübt wurde. Beschreibe den Aufbau einer passenden SQL-Abfrage.',['COUNT zählt die Übungen','GROUP BY nach dem Tanz','JOIN, damit der Name des Tanzes erscheint','ein nie geübter Tanz fehlt im Ergebnis']],
 ['Personen, die viel üben, haben in der App mehr Freundschaften. Die Leitung folgert: „Üben macht beliebt.“ Analysiere diese Folgerung.',['Korrelation, aber keine nachgewiesene Kausalität','Ursache könnte umgekehrt sein oder eine dritte Größe, zum Beispiel lange Mitgliedschaft','Vorschlag zur Prüfung, etwa Gruppen mit gleicher Mitgliedsdauer vergleichen']],
 ['Eine Person löscht ihr Konto. Erläutere am Data Life Cycle, was mit ihren Übungsdaten geschehen sollte.',['Phasen Erfassen, Speichern, Auswerten und Löschen genannt','personenbezogene Daten löschen, auch in Sicherungen nach einer Frist','zusammengefasste Zahlen ohne Personenbezug können bleiben']]]},
-{id:'p7',t:'Warnsignal am Riesenrad',th:['ti','is'],tool:{t:'logik',n:3,out:'W'},ka:['ti2','ti2','ti2','ti2','ti3'],kg:['is1','is4','is3','is2','is5'],
+{id:'p7',archiv:true,t:'Warnsignal am Riesenrad',th:['ti','is'],tool:{t:'logik',n:3,out:'W'},ka:['ti2','ti2','ti2','ti2','ti3'],kg:['is1','is4','is3','is2','is5'],
 kon:'Am Bedienpult eines Riesenrads leuchtet eine Warnlampe W. Sie wertet drei Sensoren aus. A = 1: Das Rad bewegt sich. B = 1: Alle Türen sind geschlossen. C = 1: Der Wind ist zu stark. Gewarnt wird nur, wenn sich das Rad bewegt. Dann muss mindestens eines gelten: Nicht alle Türen sind geschlossen, oder der Wind ist zu stark.',
 mat:[['M1 Vorschlag einer anderen Firma','<p>V = (A ∧ ¬B) ∨ C</p>']],
 auf:[['Stelle die vollständige Wahrheitstabelle für W auf.','I',['acht Zeilen von 000 bis 111','Ausgang W: 0, 0, 0, 0, 1, 1, 0, 1','bei A = 0 ist W immer 0','nur bei A = 1, B = 1, C = 0 bleibt W trotz Bewegung aus']],

@@ -9,7 +9,7 @@ function einlesen(x){
  const l=leer(),o={...l,...x,plan:{...l.plan,...(x.plan||{})}};
  for(const k of ['ev','self','done','rep','test','oral','verm'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
  for(const k of ['err','sims'])if(!Array.isArray(o[k]))o[k]=[];
- if(Array.isArray(o.plan?.liste))o.plan.liste=o.plan.liste.map(x=>/^Probeprüfung.*Wildkameras/.test(x?.t)?{...x,t:'Zusätzliche Probeprüfung nach Wahl'}:x);
+ if(Array.isArray(o.plan?.liste))o.plan.liste=o.plan.liste.map(x=>/^Probeprüfung.*(Wildkameras|Kajakverleih|Tanz-App|Riesenrad)|^Zusätzliche Probeprüfung/.test(x?.t)?{...x,t:'Eine Probeprüfung wiederholen'}:x);
  if(o.lauf&&!SIMS.some(s=>s.id===o.lauf.id))o.lauf=null;
  if(x.fassung!==2){o.fassung=2;
   /* bisher richtig Gelöstes war nicht mehr vorgemerkt: einmal nach etwa sieben Tagen wieder vorlegen */
