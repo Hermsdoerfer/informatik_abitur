@@ -1,8 +1,8 @@
 /* Kompetenzen zu den Teilaufgaben (ka) und Gesprächsfragen (kg) der ersten vier Prüfungen */
 Object.entries({
-p1:[['al2','al1','al5','al6','al6'],['is2','is2','is3','is4','is5']],
-p2:[['dm4','dm1','dm3','dm3','dm4'],['ti1','ti1','ti1','ti2','ti3']],
-p3:[['rn1','rn1','rn4','rn4','rn1'],['sa4','sa4','sa3','sa3','sa4']],
+p1:[['al2','al1','al5','al6','al6'],['is2','is4','is5','ki1','wi1']],
+p2:[['dm4','dm1','dm3','dm3','dm4'],['ti1','ti2','ti3','ki3','wi2']],
+p3:[['rn1','rn1','rn4','rn4','rn1'],['sa4','sa3','sa3','ki4','wi3']],
 p4:[['ki1','ki2','ki3','ki3','ki4'],['wi1','wi2','wi2','wi3','wi3']]}).forEach(([id,[ka,kg]])=>Object.assign(SIMS.find(s=>s.id===id),{ka,kg}));
 const KAJAK=`class Kajak:
     def __init__(self, nummer, plaetze):
