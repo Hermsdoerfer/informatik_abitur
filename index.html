@@ -95,7 +95,7 @@ dialog{border:3px solid var(--tinte);background:var(--papier);color:var(--tinte)
 </style></head><body>
 <div id="kopf"><a class="titel" href="#start"><i class="punkt"></i>Haltepunkt<small>Mündliches Abitur Informatik, Grundkurs</small></a><nav aria-label="Hauptnavigation"></nav><div class="thnav" role="navigation" aria-label="Themen"></div></div>
 <main tabindex="-1" style="outline:none"><p>Die Seite wird geladen.</p></main>
-<footer><a href="#hinweise">Verantwortliche und Datenschutz</a></footer>
+<footer><a href="#hinweise">Datenschutz</a></footer>
 <!-- Enthaltene freie Software: Skulpt und sql.js (MIT). Schriften: Recursive und Atkinson Hyperlegible (SIL Open Font License 1.1). -->
 <noscript>Diese Seite benötigt JavaScript.</noscript>
 <!-- Inhalte: TOPICS, TEST, ORAL, SIMS, SOFT. Werkzeuge und Modelle: TOOLS, MOD. Bibliotheken stehen am Ende. -->
@@ -1700,12 +1700,8 @@ function pFort(){const a=Object.values(KOMP),z=s=>a.filter(k=>stand(k.id)===s).l
  seite(H('Fortschritt'),w)}
 /* ---------- Navigation ---------- */
 const NAV=[['start','Start'],['test','Lernstand'],['themen','Themen'],['sprechen','Mündlich üben'],['praxis','Am Rechner'],['pruefung','Probeprüfung'],['wiederholen','Wiederholen'],['fortschritt','Fortschritt']];
-/* Seite mit Angaben zu Verantwortlichen und Datenschutz. Texte in eckigen Klammern vor der Veröffentlichung ersetzen */
-function pHinweise(){seite(H('Verantwortliche und Datenschutz'),el('<p class="meld">Entwurf: Die Angaben in eckigen Klammern müssen vor der Veröffentlichung ersetzt und mit der Schule abgestimmt werden.</p>'),
- el('<section><h2>Verantwortlich für diese Seite</h2><p>[Vorname Nachname]<br>[Schule]<br>[Straße und Hausnummer]<br>[Postleitzahl und Ort]<br>E-Mail: [dienstliche Adresse]</p><p>Fragen zum Datenschutz beantwortet: [Datenschutzbeauftragte Person der Schule, Kontakt]</p></section>'),
- el('<section><h2>Welche Daten entstehen</h2><ul><li><b>Lernstand:</b> Ergebnisse, Selbsteinschätzung, Notizen, Lernplan und angefangene Eingaben liegen nur im Speicher dieses Browsers. Sie werden nicht übertragen.</li><li><b>Tonaufnahmen:</b> Sie bleiben im Arbeitsspeicher des Geräts und verschwinden, wenn du die Seite schließt oder neu lädst.</li><li><b>Export:</b> Die Datei mit dem Lernstand entsteht nur, wenn du sie selbst speicherst. Gib sie nur an Personen weiter, die sie sehen sollen.</li><li><b>Keine externen Dienste:</b> Schriften, Werkzeuge und Übungsdateien sind in der Seite enthalten. Es gibt keine Statistik, keine Werbung und keine Anmeldung.</li></ul></section>'),
- el('<section><h2>Bereitstellung</h2><p>Die Seite wird bereitgestellt über: [Anbieter oder Schulserver, Ort]. Beim Aufruf verarbeitet der Anbieter technische Daten wie die IP-Adresse. Einzelheiten: [Link zur Datenschutzerklärung des Anbieters].</p></section>'),
- el('<section><h2>Löschen und Rechte</h2><p>Du löschst alle Daten dieser Seite unter <a href="#fortschritt">Fortschritt</a> mit „Alles zurücksetzen“ oder über die Einstellungen des Browsers. An einem gemeinsam genutzten Gerät solltest du das nach dem Lernen tun. Auskunft und Beschwerde: [zuständige Aufsichtsbehörde, Kontakt].</p></section>'),el('<p class="klein">Stand: [Datum]</p>'))}
+/* Kurze Seite zum Datenschutz. Name und Kontakt bei Bedarf hier ergänzen */
+function pHinweise(){seite(H('Datenschutz'),P('Dein Lernstand, deine Notizen und deine Aufnahmen bleiben auf deinem Gerät. Die Seite überträgt sie nicht. Aufnahmen verschwinden, sobald du die Seite schließt oder neu lädst.'),P('Die Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technische Daten wie die IP-Adresse.'),el('<p>Unter <a href="#fortschritt">Fortschritt</a> kannst du mit „Alles zurücksetzen“ alles löschen. An einem gemeinsam genutzten Gerät solltest du das nach dem Lernen tun.</p>'))}
 function route(){
  if(simAktiv&&location.hash!=='#pruefung-lauf'){const z=location.hash.slice(1)||'start';history.pushState(null,'','#pruefung-lauf');simFrage(z);return}
  aufraeumen();document.title='Haltepunkt, mündliches Abitur Informatik';const h=(location.hash.slice(1)||'start'),[a,...r]=h.split('-'),b=r.join('-');let u=a==='aufgabe'?nachId(b):null,akt=a==='thema'||u?'themen':a==='druck'?'pruefung':a;if(u&&SOFT.includes(u))akt='praxis';simAktiv=false;
