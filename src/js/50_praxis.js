@@ -75,8 +75,8 @@ stolper:['Text steht in einfachen Anführungszeichen: ort = \'Dresden\'.','Kommt
 tut:[
 ['Datei öffnen','Wähle Datei, Öffnen. Die Übungsdateien haben keine Endung. Benenne sie nach dem Herunterladen nicht um.'],
 ['Deutsch und Raster einstellen','Unter Einstellungen (Settings) wählst du die Sprache de und „Gitter zeichnen“. Nach dem Wechsel der Sprache startest du das Programm neu.'],
-['Bauteile setzen','Klicke links auf ein Bauteil und danach auf die Zeichenfläche. Die Anzahl der Eingänge stellst du unten links ein, bevor du das Gatter setzt.'],
-['Verbinden','Klicke zuerst auf den Ausgang eines Bauteils und dann auf den Eingang des nächsten. Einen Knotenpunkt auf einer Leitung setzt du mit gedrückter Umschalttaste. Mit Entf löschst du Markiertes.'],
+['Bauteile setzen','Klicke links auf ein Bauteil und danach auf die Zeichenfläche. Die Anzahl der Eingänge stellst du unten links ein, bevor du das Gatter setzt.','log2','Links die Bauteile, darunter die Anzahl der Eingänge'],
+['Verbinden','Klicke zuerst auf den Ausgang eines Bauteils und dann auf den Eingang des nächsten. Unten am Rand steht danach „angeschlossen“. Einen Knotenpunkt auf einer Leitung setzt du mit gedrückter Umschalttaste. Mit Entf löschst du Markiertes.','log3','Die letzte Leitung ist noch offen, es fehlt der Klick auf den Eingang der LED'],
 ['Simulieren','Klicke auf „Simulieren“ und schalte die Schalter durch Anklicken. Rote Leitungen führen eine 1. Zum Weiterzeichnen beendest du die Simulation mit einem zweiten Klick.','log1','Simulation: A = 1 und B = 1, die Tür öffnet'],
 ['Vollständig prüfen','Stelle nacheinander alle Zeilen der Wahrheitstabelle ein, bei drei Schaltern sind das acht. Vergleiche jedes Mal die LED mit der Tabelle.'],
 ['Sichern','Beende die Simulation und speichere mit dem Diskettensymbol oder über das Menü Datei.']],
