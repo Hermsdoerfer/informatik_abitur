@@ -63,5 +63,8 @@ const FALSCH_NETZ={'rn-15':[{eintrag:'192.168.30.20',ger:{'Säge':{dns:'192.168.
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'var')),py=V.filter(v=>v.code).map(v=>({c:v.code,a:v.ans.map(x=>x[1][0]),id:v.id}));
  fs.writeFileSync(path.join(tmp,'v.json'),JSON.stringify({py,rest:V.filter(v=>!v.code)}));
  console.log(execFileSync('python3',['-I',path.join(__dirname,'varianten.py'),path.join(tmp,'v.json')]).toString().trim());
+ // Behauptungen unter „Zeilen erklären“ mit Python und SQLite nachrechnen
+ const Z=await p.evaluate(()=>({z:ZEILEN.map(z=>z[0]),db:DBS.tier}));fs.writeFileSync(path.join(tmp,'z.json'),JSON.stringify(Z));
+ console.log(execFileSync('python3',['-I',path.join(__dirname,'zeilen.py'),path.join(tmp,'z.json')]).toString().trim());
  ok(!p.fehler.length,'Konsole: '+p.fehler.slice(0,3).join(' | '));
  await ende();schluss('Aufgaben')})().catch(e=>{console.error(e);process.exit(1)});
