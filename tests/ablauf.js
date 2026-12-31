@@ -124,6 +124,7 @@ const ALT={v:1,ev:{ti1:[{s:2,src:'test',t:'2026-11-02'}],al1:[{s:2,src:'al-1',t:
  for(const h of ['start','test','thema-ti','praxis-browser','fortschritt','pruefung','sprechen']){await geh(p,h);const o=await p.evaluate(()=>$$('main button,main a,main input,main select,main textarea,main [role=button]').filter(e=>e.offsetParent!==null||e.closest('svg')).filter(e=>!(e.textContent.trim()||e.getAttribute('aria-label')||(e.id&&document.querySelector(`label[for="${e.id}"]`)?.textContent.trim())||e.closest('label')?.textContent.trim())).map(e=>e.outerHTML.slice(0,90)));ok(!o.length,`${h}: Element ohne Namen ${o[0]}`)}
  ok(!p.fehler.length,'Konsole 5: '+p.fehler.slice(0,3).join(' | '));
 
+ ok(await p.evaluate(()=>Promise.all([...document.querySelectorAll('link[rel=icon]')].map(async l=>{const i=new Image();i.src=l.href;await i.decode();return i.naturalWidth>0})).then(r=>r.length===2&&r.every(Boolean)).catch(()=>false))&&fs.existsSync(path.join(__dirname,'..','apple-touch-icon.png')),'Icon');
  // 11 Bilder der Kurzanleitungen
  z=await p.evaluate(()=>Promise.all(WERK.flatMap(w=>w.tut.filter(t=>t[2]).map(async t=>{const i=new Image();i.src=BILDER[t[2]];try{await i.decode();return i.naturalWidth>300&&t[3]?null:t[2]}catch{return t[2]}}))));ok(z.length===18&&!z.some(Boolean),'Bilder der Kurzanleitungen: '+z.filter(Boolean));ok(await p.evaluate(()=>['python','dbbrowser'].every(i=>WERK.find(w=>w.id===i).tut.filter(t=>t[2]).length===4)),'je vier Bilder zu Python und DB Browser');
  // 12 Texte: keine Gedankenstriche

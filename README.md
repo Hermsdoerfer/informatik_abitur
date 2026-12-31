@@ -14,6 +14,7 @@ node build.js
 - `src/js/65`: neue Zahlen und Listen für die Wiederholung
 - `src/js/70` und `75`: Editoren und Prüfroutinen, `81`: Lernstand und Entwürfe, `91` bis `99`: Seiten
 - `src/dateien/`: Übungsdateien zum Herunterladen, `werkzeug/`: Programme, die sie erzeugen
+- `src/icon.svg` und `src/icon-32.png`: Icon im Browser-Tab, `apple-touch-icon.png`: Icon für den Startbildschirm
 - `src/js/99_navigation.js`: Navigation und Seite zum Datenschutz
 
 ## Testen
