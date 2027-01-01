@@ -50,4 +50,13 @@ while offen:
         v = x.replace('S', y)
         if len(v) <= 6: (offen if 'S' in v else [] ).append(v); 'S' in v or fertig.add(v)
 eq(sorted(x for x in fertig if len(x) <= 3), ['aab', 'ab', 'b'])
+# Beispiele auf den Themenseiten
+b = d['bsp']; eq(sorted(b), sorted(['ti', 'al', 'rn', 'is', 'dm', 'sa', 'ki', 'wi'])); eq(all(w <= 215 for w in d['woerter']), True)
+eq(format(-6 & 255, '08b') in b['ti'][1], True); eq(-128 + 64 + 32 + 16 + 8 + 2, -6)
+eq(bau(b['al'][2])['f'].inhalt, 500)
+eq(''.join(chr((ord(x) + ord('BADB'[i]) - 130) % 26 + 65) for i, x in enumerate('MAUS')), 'NAXT'); eq('NAXT' in b['is'][1], True)
+eq(f(b['dm'][2]), [('Dresden', 3), ('Meißen', 1), ('Radebeul', 2)])
+eq('aab' in fertig, True)
+eq((30000 / 1000 + .5, round(30000 / 100000 + .5, 2)), (30.5, .8))
+print('Wörter je Zusammenfassung:', d['woerter'])
 print(f'Zeilen erklären: {n} Angaben geprüft')
